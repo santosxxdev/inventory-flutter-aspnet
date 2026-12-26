@@ -1,0 +1,33 @@
+# ---------- .NET (backend) ----------
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+.vs/
+*.db
+*.db-shm
+*.db-wal
+appsettings.*.Local.json
+
+# ---------- Flutter / Dart (mobile) ----------
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.gradle/
+local.properties
+**/ios/Pods/
+**/ios/.symlinks/
+**/android/.gradle/
+*.lock
+!pubspec.lock
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+*.log
